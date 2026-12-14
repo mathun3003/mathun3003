@@ -2,7 +2,7 @@
 
 <a href="https://www.linkedin.com/in/mathis-hunke" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I'm an Information Systems Master's student with keen interest in Machine Learning and Software Engineering.
+I'm an Information Systems graduate with keen interest in Machine Learning and Software Engineering.
 
 ### Bio
 
